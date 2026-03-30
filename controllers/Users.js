@@ -1,4 +1,4 @@
-import Users from "../../MongoDBb/models/Users";
+import Users from "../models/Users";
 
 // getUsers
 export async function getUsers(req, res, next) {
